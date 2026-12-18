@@ -25,7 +25,7 @@ I am interested in building agents that understand users over time and use memor
 
 - **Oct. 2026** · [SC-Embedding](https://github.com/yulinlp/SC-Embedding) is under review at **WWW 2027**. Code is available.
 
-- **Sept. 2026** · [CUE-Mem](https://arxiv.org/abs/2609.32574), our benchmark for long-term user memory from implicit multimodal cues, is now available on arXiv. Under review at **AAAI 2027**.
+- **Sept. 2026** · [CUE-Mem](https://arxiv.org/abs/2609.32574), our benchmark for long-term user memory from implicit multimodal cues, is now available on arXiv.
 
 - **2026** · [OP-Bench](https://arxiv.org/abs/2601.13722), our work on over-personalization in memory-augmented conversational agents, is accepted to **EMNLP 2026**.
 - **2026** · Our work on proactive memory retrieval, tool-enhanced emotional support, and personalized-agent safety appears at **ACL 2026 / Findings**.
