@@ -39,16 +39,15 @@
       },
       {
         "authors": "Yulin Hu, Yanyan Zhao, Zimo Long, Jiahe Guo, Xingyu Sui, Xing Fu, Yutai Hou, Qianchao Wang, XIAO ZHAO, Dandan Tu, Weixiang Zhao, Bing Qin",
-        "venue_type": "preprint",
+        "venue_type": "conference",
         "distinction": "",
         "distinction_source": "",
         "featured_citations": false,
-        "submission_status": "Under Review",
         "student_first_author": false,
         "first_author": true,
         "title": "How Do Language Models Use Memory? From Internal Strategy Readout to Adaptive Control",
         "venue": "ICLR 2027",
-        "paper_url": "https://github.com/yulinlp/How-LLMs-Use-Memory",
+        "paper_url": "https://openreview.net/forum?id=4DnDvAwDsJ",
         "links": [
           {
             "label": "Code",
@@ -263,6 +262,33 @@
     "name": "Safety Alignment & Role-playing",
     "id": "safety-alignment",
     "papers": [
+      {
+        "title": "Concord: Co-Evolving Executors and Guards for Agentic Safety Rapport",
+        "authors": "Jiahe Guo, Yanyan Zhao, Xiangran Guo, Yulin Hu, Xingyu Sui, Yingshuo Wang, Weixiang Zhao, Bing Qin",
+        "venue": "ICLR 2027",
+        "venue_type": "conference",
+        "paper_url": "https://openreview.net/forum?id=5EqmkQN9bK",
+        "links": [],
+        "tags": [
+          {
+            "label": "Safety",
+            "style": "safety"
+          },
+          {
+            "label": "Agent",
+            "style": "agent"
+          },
+          {
+            "label": "Memory",
+            "style": "memory"
+          }
+        ],
+        "distinction": "",
+        "distinction_source": "",
+        "featured_citations": false,
+        "student_first_author": false,
+        "first_author": false
+      },
       {
         "title": "When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents",
         "authors": "Jiahe Guo, Xiangran Guo, Yulin Hu, Zimo Long, Xingyu Sui, Xuda Zhi, Yongbo Huang, Hao He, Weixiang Zhao, Yanyan Zhao, Bing Qin",

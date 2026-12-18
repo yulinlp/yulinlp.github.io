@@ -17,9 +17,11 @@ I am interested in building agents that understand users over time and use memor
 
 <h2 id="news">🔥 News</h2>
 
+- **Dec. 2026** · [How Do Language Models Use Memory?](https://openreview.net/forum?id=4DnDvAwDsJ) and [Concord](https://openreview.net/forum?id=5EqmkQN9bK) were accepted to **ICLR 2027**.
+
 - **Nov. 2026** · Admitted to the Ph.D. program at **Harbin Institute of Technology** through the master's-to-Ph.D. transfer pathway. I will begin my doctoral studies in **Spring 2027**.
 
-- **Oct. 2026** · [SC-Embedding](https://github.com/yulinlp/SC-Embedding) is under review at **WWW 2027**, and [How Do Language Models Use Memory?](https://github.com/yulinlp/How-LLMs-Use-Memory) is under review at **ICLR 2027**. Code is available for both projects.
+- **Oct. 2026** · [SC-Embedding](https://github.com/yulinlp/SC-Embedding) is under review at **WWW 2027**. Code is available.
 
 - **Sept. 2026** · [CUE-Mem](https://arxiv.org/abs/2609.32574), our benchmark for long-term user memory from implicit multimodal cues, is now available on arXiv. Under review at **AAAI 2027**.
 
@@ -87,6 +89,6 @@ I am interested in building agents that understand users over time and use memor
 - **Journal Reviewer:** Science China Information Sciences (SCIS).
 - **Conference Reviewer:** ICLR 2027, WWW 2027.
 
-<footer class="site-credit">Last updated: November 2026 · Built with <a href="https://github.com/RayeRen/acad-homepage.github.io">AcadHomepage</a>, following <a href="https://lightchen233.github.io/">Qiguang Chen's homepage</a>.
+<footer class="site-credit">Last updated: December 2026 · Built with <a href="https://github.com/RayeRen/acad-homepage.github.io">AcadHomepage</a>, following <a href="https://lightchen233.github.io/">Qiguang Chen's homepage</a>.
 <div class="site-traffic" aria-live="polite"><span id="busuanzi_container_site_pv" style="display: none;">Page views: <span id="busuanzi_value_site_pv"></span></span></div>
 </footer>
