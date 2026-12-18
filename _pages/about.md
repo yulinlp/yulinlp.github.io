@@ -19,6 +19,8 @@ I am interested in building agents that understand users over time and use memor
 
 - **Dec. 2026** · [How Do Language Models Use Memory?](https://openreview.net/forum?id=4DnDvAwDsJ) and [Concord](https://openreview.net/forum?id=5EqmkQN9bK) were accepted to **ICLR 2027**.
 
+- **Dec. 2026** · [LENS](https://arxiv.org/abs/2410.04407), our work on multilingual enhancement for large language models, was accepted to **AAAI 2027**.
+
 - **Nov. 2026** · Admitted to the Ph.D. program at **Harbin Institute of Technology** through the master's-to-Ph.D. transfer pathway. I will begin my doctoral studies in **Spring 2027**.
 
 - **Oct. 2026** · [SC-Embedding](https://github.com/yulinlp/SC-Embedding) is under review at **WWW 2027**. Code is available.

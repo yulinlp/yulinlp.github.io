@@ -730,8 +730,8 @@
       },
       {
         "title": "LENS: Rethinking Multilingual Enhancement for Large Language Models",
-        "authors": "Weixiang Zhao, Yulin Hu, Jiahe Guo, Xingyu Sui, Tongtong Wu, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che, Ting Liu",
-        "venue": "arXiv 2024",
+        "authors": "Weixiang Zhao, Yulin Hu, Jiahe Guo, Xingyu Sui, Fuji Liu, Tongtong Wu, Yang Deng, Yanyan Zhao, Wanxiang Che, Ting Liu, Bing Qin",
+        "venue": "AAAI 2027",
         "links": [
           {
             "label": "Paper",
@@ -750,7 +750,7 @@
           }
         ],
         "citations": 13,
-        "venue_type": "preprint",
+        "venue_type": "conference",
         "paper_url": "https://arxiv.org/abs/2410.04407",
         "citation_checked": "2026-12-16",
         "distinction": "",
